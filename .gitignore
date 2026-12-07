@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project specific
+*.db
+assistant.db
+test-results/
+
+# macOS
+.DS_Store

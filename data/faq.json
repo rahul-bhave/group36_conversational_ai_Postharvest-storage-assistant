@@ -1,0 +1,89 @@
+{
+  "_note": "Synthetic sample storage guide Q&A used for retrieval. Each answer is cited by its id.",
+  "entries": [
+    {
+      "id": "FAQ-01",
+      "question": "What moisture content is safe for storing grain?",
+      "keywords": "moisture safe limit percent dry grain wheat rice maize pulses content how dry before store storing level",
+      "answer": "For safe storage dry wheat to 12%, paddy and maize to 13% and pulses such as chickpea to 10% moisture or lower. Damp grain heats up and grows mould."
+    },
+    {
+      "id": "FAQ-02",
+      "question": "How do I check grain moisture without a meter?",
+      "keywords": "check test dry enough without meter bite salt jar test know",
+      "answer": "Use the salt-jar test: shake a handful of grain with dry salt in a dry glass jar for a few minutes. If the salt clumps or sticks to the glass, the grain is too wet. Dry grain also cracks cleanly when bitten."
+    },
+    {
+      "id": "FAQ-03",
+      "question": "What is hermetic storage?",
+      "keywords": "hermetic airtight bag bags sealed pics triple layer what is how work kill insects oxygen",
+      "answer": "Hermetic storage keeps grain in an airtight bag or container. Insects and grain use up the oxygen inside, so insects die without any chemical. It only works if the grain is dry and the seal is not broken."
+    },
+    {
+      "id": "FAQ-04",
+      "question": "Why should bags be stacked on pallets?",
+      "keywords": "pallets dunnage raise floor stack bags wall why high how many",
+      "answer": "Pallets keep bags off the floor so they do not draw moisture, and a 50 cm gap from the walls lets you inspect all sides and keeps rodents from hiding. Stack no more than 12 to 15 bags high."
+    },
+    {
+      "id": "FAQ-05",
+      "question": "How often should I inspect stored produce?",
+      "keywords": "inspect inspection often frequency check store how regularly",
+      "answer": "Inspect bagged grain every two weeks and sealed hermetic bags or silos from the outside every month. Check potatoes and onions every one to two weeks and fresh fruit every one to three days."
+    },
+    {
+      "id": "FAQ-06",
+      "question": "What are the signs of insect infestation?",
+      "keywords": "signs insects infestation weevils moths webbing holes dust warm grain getting heating heat hot heats infested infest tell pests bugs",
+      "answer": "Signs of infestation are live or dead insects, webbing, fine flour-like dust, small round holes in kernels, a musty smell and warm spots in the grain."
+    },
+    {
+      "id": "FAQ-07",
+      "question": "How do I keep rats and rodents out of the store?",
+      "keywords": "rats rodents mice keep out away droppings protect",
+      "answer": "Seal holes and gaps, fit metal sheet at the bottom of doors, keep the store and its surroundings clean, stack bags away from walls and use traps. Check for droppings at every inspection."
+    },
+    {
+      "id": "FAQ-08",
+      "question": "How long should onions be cured and what is curing?",
+      "keywords": "onion curing cure what is how long neck dry skins",
+      "answer": "Curing means drying the outer skins and neck of the bulb before storage. Cure onions in shade for 10 to 15 days until the necks are tight and the outer skins rustle."
+    },
+    {
+      "id": "FAQ-09",
+      "question": "Why do potatoes turn green and does light spoil them?",
+      "keywords": "potato potatoes green light greening dark spoil",
+      "answer": "Potatoes turn green and bitter when exposed to light. Store them in the dark, and do not eat or sell tubers that have turned green."
+    },
+    {
+      "id": "FAQ-10",
+      "question": "How can I stop potatoes from sprouting?",
+      "keywords": "potato potatoes sprouting sprout stop temperature best cold",
+      "answer": "Sprouting slows down at low temperature. In cold storage keep potatoes at 2 to 4 C; in a shed keep them cool, dark and well ventilated and plan for no more than about three months."
+    },
+    {
+      "id": "FAQ-11",
+      "question": "What is aflatoxin and what causes mould in maize?",
+      "keywords": "aflatoxin mould mold toxin maize damp causes poison fungus",
+      "answer": "Aflatoxin is a poison made by moulds that grow on damp maize and groundnut. It cannot be removed by cooking. Prevent it by drying quickly to 13% moisture or lower and discarding mouldy grain."
+    },
+    {
+      "id": "FAQ-12",
+      "question": "Can I mix old and new grain?",
+      "keywords": "mix old new stock grain together previous season",
+      "answer": "No. Old stock can carry insects that spread to the new harvest. Store lots separately, label them and use the oldest stock first."
+    },
+    {
+      "id": "FAQ-13",
+      "question": "How should I dry grain in the sun?",
+      "keywords": "sun dry drying how tarpaulin layer spread",
+      "answer": "Spread the grain in a thin layer on a clean tarpaulin or drying floor, never on bare soil. Stir it every hour and cover it at night or if rain threatens."
+    },
+    {
+      "id": "FAQ-14",
+      "question": "Is it safe to fumigate at home, and what records should I keep?",
+      "keywords": "fumigate fumigation safe home licensed operator records record keep register",
+      "answer": "Fumigants are highly toxic and must only be applied by a licensed pest-control operator, never at home. Keep a simple record of date in, quantity, each inspection and anything removed."
+    }
+  ]
+}

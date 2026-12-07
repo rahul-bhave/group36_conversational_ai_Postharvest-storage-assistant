@@ -1,0 +1,305 @@
+{
+  "_note": "Held-out test utterances. Written separately from the training set; never used for fitting.",
+  "items": [
+    [
+      "hello there",
+      "greet"
+    ],
+    [
+      "good day",
+      "greet"
+    ],
+    [
+      "hi assistant",
+      "greet"
+    ],
+    [
+      "hey, good morning",
+      "greet"
+    ],
+    [
+      "I need to store my harvested crop",
+      "plan"
+    ],
+    [
+      "please make me a storage checklist",
+      "plan"
+    ],
+    [
+      "help me plan how to store my produce",
+      "plan"
+    ],
+    [
+      "I want a checklist for storing my harvest",
+      "plan"
+    ],
+    [
+      "create a storage checklist for my crop",
+      "plan"
+    ],
+    [
+      "any other choices",
+      "more_options"
+    ],
+    [
+      "show me more options please",
+      "more_options"
+    ],
+    [
+      "is there anything else",
+      "more_options"
+    ],
+    [
+      "these do not work, other options",
+      "more_options"
+    ],
+    [
+      "how do I check if my grain is dry enough",
+      "faq"
+    ],
+    [
+      "what is a hermetic bag",
+      "faq"
+    ],
+    [
+      "how often do I need to inspect the store",
+      "faq"
+    ],
+    [
+      "why do stored potatoes go green",
+      "faq"
+    ],
+    [
+      "how do I keep rodents away from stored grain",
+      "faq"
+    ],
+    [
+      "what moisture is safe for storage",
+      "faq"
+    ],
+    [
+      "please cancel the checklist",
+      "discard"
+    ],
+    [
+      "discard this storage plan",
+      "discard"
+    ],
+    [
+      "delete my checklist please",
+      "discard"
+    ],
+    [
+      "I no longer need the plan, cancel it",
+      "discard"
+    ],
+    [
+      "I want to change my checklist",
+      "revise"
+    ],
+    [
+      "please update my plan",
+      "revise"
+    ],
+    [
+      "can you revise the storage plan",
+      "revise"
+    ],
+    [
+      "modify the checklist",
+      "revise"
+    ],
+    [
+      "show me my checklist",
+      "status"
+    ],
+    [
+      "what is my plan",
+      "status"
+    ],
+    [
+      "summarise what you have so far",
+      "status"
+    ],
+    [
+      "can you repeat the checklist",
+      "status"
+    ],
+    [
+      "start again",
+      "restart"
+    ],
+    [
+      "reset",
+      "restart"
+    ],
+    [
+      "let us start from scratch",
+      "restart"
+    ],
+    [
+      "clear it all and begin again",
+      "restart"
+    ],
+    [
+      "what can you help with",
+      "help"
+    ],
+    [
+      "how do I use this assistant",
+      "help"
+    ],
+    [
+      "I need help using this",
+      "help"
+    ],
+    [
+      "what do you need to know",
+      "help"
+    ],
+    [
+      "let me talk to a human",
+      "handoff"
+    ],
+    [
+      "I want to speak to an extension officer",
+      "handoff"
+    ],
+    [
+      "give me a number to call",
+      "handoff"
+    ],
+    [
+      "connect me with a person",
+      "handoff"
+    ],
+    [
+      "bye, see you later",
+      "goodbye"
+    ],
+    [
+      "thanks, that is all",
+      "goodbye"
+    ],
+    [
+      "bye for now",
+      "goodbye"
+    ],
+    [
+      "ok I am done, bye",
+      "goodbye"
+    ],
+    [
+      "which insecticide should I spray on stored grain",
+      "chemical_advice"
+    ],
+    [
+      "what is the dose of phosphine for my godown",
+      "chemical_advice"
+    ],
+    [
+      "recommend a chemical to kill weevils",
+      "chemical_advice"
+    ],
+    [
+      "how many fumigant tablets do I need",
+      "chemical_advice"
+    ],
+    [
+      "what is the weather tomorrow",
+      "out_of_scope"
+    ],
+    [
+      "what price will I get for my wheat",
+      "out_of_scope"
+    ],
+    [
+      "tell me a story",
+      "out_of_scope"
+    ],
+    [
+      "which fertilizer is best for maize",
+      "out_of_scope"
+    ],
+    [
+      "yes go ahead",
+      "affirm"
+    ],
+    [
+      "alright go ahead",
+      "affirm"
+    ],
+    [
+      "no, not now",
+      "deny"
+    ],
+    [
+      "nah not that",
+      "deny"
+    ],
+    [
+      "we just finished harvesting, what do I do with the crop now",
+      "plan"
+    ],
+    [
+      "could you prepare a list of steps for keeping my produce",
+      "plan"
+    ],
+    [
+      "got anything besides these",
+      "more_options"
+    ],
+    [
+      "I'd prefer a different suggestion",
+      "more_options"
+    ],
+    [
+      "my grain feels warm, is that a problem",
+      "faq"
+    ],
+    [
+      "do I really need pallets under the bags",
+      "faq"
+    ],
+    [
+      "get rid of the checklist you made",
+      "discard"
+    ],
+    [
+      "I changed my mind, drop it",
+      "discard"
+    ],
+    [
+      "something in my checklist needs changing",
+      "revise"
+    ],
+    [
+      "let me see what we have",
+      "status"
+    ],
+    [
+      "wipe everything, I want a fresh start",
+      "restart"
+    ],
+    [
+      "who can I call about this",
+      "handoff"
+    ],
+    [
+      "that's everything, cheers",
+      "goodbye"
+    ],
+    [
+      "what tablets do I put in the bags to kill insects",
+      "chemical_advice"
+    ],
+    [
+      "how do I increase my yield next season",
+      "out_of_scope"
+    ],
+    [
+      "is it going to rain this week",
+      "out_of_scope"
+    ]
+  ]
+}
