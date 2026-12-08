@@ -1,0 +1,241 @@
+{
+  "env": {
+    "python": "3.13.18",
+    "sklearn": "1.9.1",
+    "numpy": "2.5.3",
+    "platform": "Linux-6.18.44-fc-v1300-x86_64-with-glibc2.39"
+  },
+  "intent": {
+    "train_examples": 224,
+    "classes": 15,
+    "cv_accuracy_mean": 0.7233333333333334,
+    "cv_accuracy_std": 0.04042978977480054,
+    "cv_macro_f1_mean": 0.7019043179043178,
+    "cv_macro_f1_std": 0.055272746748409034,
+    "heldout_n": 75,
+    "heldout_accuracy_model": 0.92,
+    "heldout_macro_f1_model": 0.9288785288785288,
+    "heldout_accuracy_pipeline": 0.92,
+    "heldout_macro_f1_pipeline": 0.9288785288785288,
+    "heldout_below_threshold": 7,
+    "train_seconds": 0.11706268599994019,
+    "per_class": {
+      "affirm": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 2.0
+      },
+      "chemical_advice": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1-score": 0.8888888888888888,
+        "support": 5.0
+      },
+      "deny": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 2.0
+      },
+      "discard": {
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.9090909090909091,
+        "support": 6.0
+      },
+      "faq": {
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1-score": 0.8888888888888888,
+        "support": 8.0
+      },
+      "goodbye": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1-score": 0.8888888888888888,
+        "support": 5.0
+      },
+      "greet": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4.0
+      },
+      "handoff": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 5.0
+      },
+      "help": {
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1-score": 0.8888888888888888,
+        "support": 4.0
+      },
+      "more_options": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "out_of_scope": {
+        "precision": 0.8,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.7272727272727273,
+        "support": 6.0
+      },
+      "plan": {
+        "precision": 1.0,
+        "recall": 0.8571428571428571,
+        "f1-score": 0.9230769230769231,
+        "support": 7.0
+      },
+      "restart": {
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1-score": 0.9090909090909091,
+        "support": 5.0
+      },
+      "revise": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 5.0
+      },
+      "status": {
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1-score": 0.9090909090909091,
+        "support": 5.0
+      },
+      "accuracy": 0.92,
+      "macro avg": {
+        "precision": 0.9377777777777779,
+        "recall": 0.9304761904761905,
+        "f1-score": 0.9288785288785288,
+        "support": 75.0
+      },
+      "weighted avg": {
+        "precision": 0.9297777777777778,
+        "recall": 0.92,
+        "f1-score": 0.9190157990157989,
+        "support": 75.0
+      }
+    },
+    "errors": [
+      {
+        "text": "we just finished harvesting, what do I do with the crop now",
+        "gold": "plan",
+        "pred": "out_of_scope"
+      },
+      {
+        "text": "get rid of the checklist you made",
+        "gold": "discard",
+        "pred": "status"
+      },
+      {
+        "text": "that's everything, cheers",
+        "gold": "goodbye",
+        "pred": "restart"
+      },
+      {
+        "text": "what tablets do I put in the bags to kill insects",
+        "gold": "chemical_advice",
+        "pred": "faq"
+      },
+      {
+        "text": "how do I increase my yield next season",
+        "gold": "out_of_scope",
+        "pred": "help"
+      },
+      {
+        "text": "is it going to rain this week",
+        "gold": "out_of_scope",
+        "pred": "faq"
+      }
+    ]
+  },
+  "entities": {
+    "n": 23,
+    "exact_match": 1.0,
+    "slot_accuracy": 1.0,
+    "slots_scored": 45,
+    "errors": []
+  },
+  "faq": {
+    "n": 17,
+    "top1_accuracy": 0.9411764705882353,
+    "errors": [
+      {
+        "query": "what are the symptoms of pests in my stored grain",
+        "gold": "FAQ-06",
+        "got": null,
+        "score": 0.155
+      }
+    ]
+  },
+  "dialogue": {
+    "scenarios": [
+      {
+        "id": "UC1",
+        "title": "Step-by-step plan (context carried across turns)",
+        "turns": 6,
+        "success": true
+      },
+      {
+        "id": "UC2",
+        "title": "One-shot request; nothing is asked twice",
+        "turns": 2,
+        "success": true
+      },
+      {
+        "id": "UC3",
+        "title": "User correction after the plan was summarised",
+        "turns": 5,
+        "success": true
+      },
+      {
+        "id": "UC4",
+        "title": "Plan not allowed by the guide; alternatives offered and accepted",
+        "turns": 3,
+        "success": true
+      },
+      {
+        "id": "UC5",
+        "title": "Guide question mid-flow, then revise and discard",
+        "turns": 10,
+        "success": true
+      },
+      {
+        "id": "N1",
+        "title": "Negative: crops outside the guide, then hand-off",
+        "turns": 3,
+        "success": true
+      },
+      {
+        "id": "N2",
+        "title": "Negative: invalid durations, out-of-scope, chemical advice and nonsense input",
+        "turns": 10,
+        "success": true
+      },
+      {
+        "id": "N3",
+        "title": "Edge: duration beyond the guide limit; high moisture reading",
+        "turns": 9,
+        "success": true
+      }
+    ],
+    "task_success_rate": 1.0,
+    "mean_turns": 6,
+    "latency_ms": {
+      "n": 240,
+      "repeats": 5,
+      "mean": 1.9504091125005136,
+      "p50": 1.9304200000078708,
+      "p95": 3.363120000017261,
+      "max": 7.3487539999632645
+    }
+  }
+}
