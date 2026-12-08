@@ -1,0 +1,198 @@
+{
+  "_note": "Synthetic sample data created for the assignment. Simplified for demonstration; not agronomic advice.",
+  "crops": {
+    "wheat": {
+      "label": "Wheat",
+      "synonyms": [
+        "wheat",
+        "gehu",
+        "gehun",
+        "wheat grain",
+        "wheet",
+        "weat"
+      ]
+    },
+    "rice": {
+      "label": "Rice (paddy)",
+      "synonyms": [
+        "rice",
+        "paddy",
+        "dhan",
+        "chawal",
+        "rough rice"
+      ]
+    },
+    "maize": {
+      "label": "Maize",
+      "synonyms": [
+        "maize",
+        "corn",
+        "makka",
+        "makai",
+        "maiz"
+      ]
+    },
+    "chickpea": {
+      "label": "Chickpea",
+      "synonyms": [
+        "chickpea",
+        "chickpeas",
+        "chana",
+        "gram",
+        "bengal gram",
+        "chole"
+      ]
+    },
+    "potato": {
+      "label": "Potato",
+      "synonyms": [
+        "potato",
+        "potatoes",
+        "aloo",
+        "alu",
+        "potatoe",
+        "potatos"
+      ]
+    },
+    "onion": {
+      "label": "Onion",
+      "synonyms": [
+        "onion",
+        "onions",
+        "pyaz",
+        "pyaaz",
+        "kanda",
+        "onoin",
+        "onian"
+      ]
+    },
+    "tomato": {
+      "label": "Tomato",
+      "synonyms": [
+        "tomato",
+        "tomatoes",
+        "tamatar",
+        "tomatoe",
+        "tomatos"
+      ]
+    },
+    "apple": {
+      "label": "Apple",
+      "synonyms": [
+        "apple",
+        "apples",
+        "seb",
+        "aple"
+      ]
+    }
+  },
+  "storage_types": {
+    "warehouse_bags": {
+      "label": "jute bags in a warehouse",
+      "synonyms": [
+        "warehouse",
+        "godown",
+        "jute bags",
+        "gunny bags",
+        "gunny bag",
+        "jute bag",
+        "sacks",
+        "bags in a warehouse",
+        "store room",
+        "storeroom",
+        "bagged storage"
+      ]
+    },
+    "hermetic_bags": {
+      "label": "hermetic bags",
+      "synonyms": [
+        "hermetic bags",
+        "hermetic bag",
+        "hermetic",
+        "airtight bags",
+        "airtight bag",
+        "airtight",
+        "pics bags",
+        "pics bag",
+        "triple layer bags",
+        "sealed bags"
+      ]
+    },
+    "metal_silo": {
+      "label": "a metal silo",
+      "synonyms": [
+        "metal silo",
+        "silo",
+        "metal bin",
+        "grain bin",
+        "steel bin",
+        "steel silo"
+      ]
+    },
+    "cold_storage": {
+      "label": "cold storage",
+      "synonyms": [
+        "cold storage",
+        "cold store",
+        "cold room",
+        "refrigerated storage",
+        "refrigerated store",
+        "cold chain",
+        "refrigerator",
+        "fridge"
+      ]
+    },
+    "ventilated_shed": {
+      "label": "a ventilated shed",
+      "synonyms": [
+        "ventilated shed",
+        "ventilated structure",
+        "ventilated store",
+        "onion shed",
+        "chawl",
+        "kanda chawl",
+        "open shed",
+        "shed",
+        "bamboo structure",
+        "ventilated room"
+      ]
+    }
+  },
+  "unsupported_crops": [
+    "dragon fruit",
+    "sugarcane",
+    "sugar cane",
+    "cotton",
+    "banana",
+    "bananas",
+    "mango",
+    "mangoes",
+    "grapes",
+    "milk",
+    "fish",
+    "flowers",
+    "tea",
+    "coffee",
+    "soybean",
+    "soyabean",
+    "groundnut",
+    "peanut",
+    "mustard",
+    "garlic",
+    "ginger",
+    "cabbage",
+    "carrot",
+    "carrots",
+    "spinach",
+    "strawberry",
+    "strawberries",
+    "papaya",
+    "barley",
+    "millet",
+    "bajra",
+    "jowar",
+    "sorghum",
+    "lentil",
+    "lentils"
+  ]
+}

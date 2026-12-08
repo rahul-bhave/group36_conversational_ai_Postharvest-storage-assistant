@@ -1,0 +1,166 @@
+{
+  "_note": "Labelled utterances for the entity extractor. 'expected' is the slot the assistant had just asked for; 'offering' means numbered alternatives were on screen. Durations are compared in days.",
+  "items": [
+    {
+      "text": "I want to store wheat in hermetic bags for 6 months",
+      "expect": {
+        "crop": "wheat",
+        "storage_type": "hermetic_bags",
+        "duration": 180
+      }
+    },
+    {
+      "text": "onions in a ventilated shed for 4 months",
+      "expect": {
+        "crop": "onion",
+        "storage_type": "ventilated_shed",
+        "duration": 120
+      }
+    },
+    {
+      "text": "keep my chana in a godown for about ten weeks",
+      "expect": {
+        "crop": "chickpea",
+        "storage_type": "warehouse_bags",
+        "duration": 70
+      }
+    },
+    {
+      "text": "paddy in gunny bags, 90 days",
+      "expect": {
+        "crop": "rice",
+        "storage_type": "warehouse_bags",
+        "duration": 90
+      }
+    },
+    {
+      "text": "tomatos in the fridge for a week",
+      "expect": {
+        "crop": "tomato",
+        "storage_type": "cold_storage",
+        "duration": 7
+      }
+    },
+    {
+      "text": "I harvested maiz and will use a metal silo",
+      "expect": {
+        "crop": "maize",
+        "storage_type": "metal_silo"
+      }
+    },
+    {
+      "text": "makka in a steel bin for half a year",
+      "expect": {
+        "crop": "maize",
+        "storage_type": "metal_silo",
+        "duration": 180
+      }
+    },
+    {
+      "text": "aloo in a cold room",
+      "expect": {
+        "crop": "potato",
+        "storage_type": "cold_storage"
+      }
+    },
+    {
+      "text": "not a silo, hermetic bags",
+      "expect": {
+        "storage_type": "hermetic_bags"
+      }
+    },
+    {
+      "text": "seb for a fortnight in an open shed",
+      "expect": {
+        "crop": "apple",
+        "storage_type": "ventilated_shed",
+        "duration": 14
+      }
+    },
+    {
+      "text": "potatoes in airtight bags for 3-4 months",
+      "expect": {
+        "crop": "potato",
+        "storage_type": "hermetic_bags",
+        "duration": 120
+      }
+    },
+    {
+      "text": "wheat, moisture is 15%",
+      "expect": {
+        "crop": "wheat",
+        "moisture": 15.0
+      }
+    },
+    {
+      "text": "I want to store dragon fruit",
+      "expect": {
+        "crop_unsupported": "dragon fruit"
+      }
+    },
+    {
+      "text": "store sugarcane for 2 months",
+      "expect": {
+        "crop_unsupported": "sugarcane",
+        "duration": 60
+      }
+    },
+    {
+      "text": "change it to 2 months",
+      "expect": {
+        "duration": 60
+      }
+    },
+    {
+      "text": "kanda chawl, 45 days",
+      "expect": {
+        "storage_type": "ventilated_shed",
+        "duration": 45,
+        "crop": "onion"
+      }
+    },
+    {
+      "text": "chickpeas in pics bags for a couple of months",
+      "expect": {
+        "crop": "chickpea",
+        "storage_type": "hermetic_bags",
+        "duration": 60
+      }
+    },
+    {
+      "text": "I need a storage checklist",
+      "expect": {}
+    },
+    {
+      "text": "what is the weather today",
+      "expect": {}
+    },
+    {
+      "text": "for 5 years",
+      "expect": {
+        "duration_error": "too_long"
+      }
+    },
+    {
+      "text": "any",
+      "expected": "storage_type",
+      "expect": {
+        "storage_type": "recommend"
+      }
+    },
+    {
+      "text": "3",
+      "expected": "duration",
+      "expect": {
+        "duration_error": "no_unit"
+      }
+    },
+    {
+      "text": "the second one",
+      "offering": true,
+      "expect": {
+        "choice": 2
+      }
+    }
+  ]
+}
