@@ -1,0 +1,545 @@
+{
+  "_note": "Synthetic sample data created for the assignment. Simplified for demonstration; not agronomic advice.",
+  "title": "Sample postharvest storage guide (synthetic)",
+  "long_storage_days": 60,
+  "crops": {
+    "wheat": {
+      "label": "Wheat",
+      "group": "grain",
+      "safe_moisture_pct": 12,
+      "prepare": [
+        [
+          "WH1",
+          "Dry the grain to 12% moisture or lower and let it cool before filling."
+        ],
+        [
+          "WH2",
+          "Clean the grain: remove chaff, broken kernels, dust and any infested lots."
+        ],
+        [
+          "WH3",
+          "Do not mix newly harvested wheat with old stock."
+        ]
+      ],
+      "watch": [
+        [
+          "WH4",
+          "Look for live insects, webbing, a musty smell or warm spots in the grain."
+        ]
+      ],
+      "finish": [
+        [
+          "WH5",
+          "Use the oldest stock first and sieve out any insect damage before milling or sale."
+        ]
+      ]
+    },
+    "rice": {
+      "label": "Rice (paddy)",
+      "group": "grain",
+      "safe_moisture_pct": 13,
+      "prepare": [
+        [
+          "RI1",
+          "Dry paddy to 13% moisture or lower; dry in thin layers and avoid re-wetting at night."
+        ],
+        [
+          "RI2",
+          "Winnow and clean the paddy; remove straw, stones and immature grains."
+        ],
+        [
+          "RI3",
+          "Keep varieties and harvest lots separate and label each stack."
+        ]
+      ],
+      "watch": [
+        [
+          "RI4",
+          "Check for moths, weevils, caking, discolouration and a sour smell."
+        ]
+      ],
+      "finish": [
+        [
+          "RI5",
+          "Take out the oldest lots first and re-dry any paddy that has picked up moisture before milling."
+        ]
+      ]
+    },
+    "maize": {
+      "label": "Maize",
+      "group": "grain",
+      "safe_moisture_pct": 13,
+      "prepare": [
+        [
+          "MZ1",
+          "Dry shelled maize to 13% moisture or lower; damp maize develops mould and aflatoxin."
+        ],
+        [
+          "MZ2",
+          "Sort out mouldy, discoloured, broken and insect-damaged kernels."
+        ],
+        [
+          "MZ3",
+          "Shell carefully to avoid cracked kernels, which spoil faster."
+        ]
+      ],
+      "watch": [
+        [
+          "MZ4",
+          "Check for weevils, grain borers, visible mould and heating inside the bulk."
+        ]
+      ],
+      "finish": [
+        [
+          "MZ5",
+          "Discard any mouldy maize; do not feed it to people or animals."
+        ]
+      ]
+    },
+    "chickpea": {
+      "label": "Chickpea",
+      "group": "pulse",
+      "safe_moisture_pct": 10,
+      "prepare": [
+        [
+          "CP1",
+          "Dry chickpea to 10% moisture or lower."
+        ],
+        [
+          "CP2",
+          "Clean and grade; remove split, shrivelled and bruchid-damaged seed."
+        ],
+        [
+          "CP3",
+          "Store seed for sowing separately from grain for eating."
+        ]
+      ],
+      "watch": [
+        [
+          "CP4",
+          "Look for bruchid beetles, round exit holes in the seed and white eggs on the seed coat."
+        ]
+      ],
+      "finish": [
+        [
+          "CP5",
+          "Sieve before use and use lots with any insect damage first."
+        ]
+      ]
+    },
+    "potato": {
+      "label": "Potato",
+      "group": "tuber_bulb",
+      "safe_moisture_pct": null,
+      "prepare": [
+        [
+          "PO1",
+          "Cure the tubers for 10 to 14 days in shade so the skin sets and wounds heal."
+        ],
+        [
+          "PO2",
+          "Sort out cut, bruised, green and diseased tubers; store only sound ones."
+        ],
+        [
+          "PO3",
+          "Do not wash potatoes before storage; brush off loose soil."
+        ]
+      ],
+      "watch": [
+        [
+          "PO4",
+          "Check for sprouting, soft rot, greening and a bad smell; remove affected tubers at once."
+        ]
+      ],
+      "finish": [
+        [
+          "PO5",
+          "Bring cold-stored potatoes up to room temperature slowly before handling or sale."
+        ]
+      ]
+    },
+    "onion": {
+      "label": "Onion",
+      "group": "tuber_bulb",
+      "safe_moisture_pct": null,
+      "prepare": [
+        [
+          "ON1",
+          "Cure the bulbs in shade for 10 to 15 days until the necks are tight and the outer skins are dry."
+        ],
+        [
+          "ON2",
+          "Cut the tops leaving a 2 to 3 cm neck; sort out thick-necked, bruised, doubled and sprouted bulbs."
+        ],
+        [
+          "ON3",
+          "Keep bulbs dry at all times; never store onions that were rained on without re-drying."
+        ]
+      ],
+      "watch": [
+        [
+          "ON4",
+          "Check for sprouting, rooting, black mould and soft or smelly bulbs; remove them at once."
+        ]
+      ],
+      "finish": [
+        [
+          "ON5",
+          "Grade again when taking out; sell or use bulbs that are starting to sprout first."
+        ]
+      ]
+    },
+    "tomato": {
+      "label": "Tomato",
+      "group": "fruit",
+      "safe_moisture_pct": null,
+      "prepare": [
+        [
+          "TO1",
+          "Harvest at the mature-green or breaker stage in the cool of the morning for the longest life."
+        ],
+        [
+          "TO2",
+          "Sort out cracked, bruised, over-ripe and diseased fruit."
+        ],
+        [
+          "TO3",
+          "Pack in shallow ventilated crates, no more than three layers deep; never in sacks."
+        ]
+      ],
+      "watch": [
+        [
+          "TO4",
+          "Check daily for soft, leaking or mouldy fruit and remove it so it does not spoil the rest."
+        ]
+      ],
+      "finish": [
+        [
+          "TO5",
+          "Move ripe fruit to market first; do not return chilled ripe fruit to warm storage for long."
+        ]
+      ]
+    },
+    "apple": {
+      "label": "Apple",
+      "group": "fruit",
+      "safe_moisture_pct": null,
+      "prepare": [
+        [
+          "AP1",
+          "Pick at the right maturity and handle gently; bruised apples do not keep."
+        ],
+        [
+          "AP2",
+          "Grade by size and quality; keep fallen or damaged fruit out of long storage."
+        ],
+        [
+          "AP3",
+          "Pre-cool the fruit within a day of picking and pack in clean ventilated crates or cartons."
+        ]
+      ],
+      "watch": [
+        [
+          "AP4",
+          "Check for shrivelling, rots, scald and softening; remove damaged fruit."
+        ]
+      ],
+      "finish": [
+        [
+          "AP5",
+          "Take out the oldest and softest lots first and keep fruit cool until sale."
+        ]
+      ]
+    }
+  },
+  "storage_types": {
+    "warehouse_bags": {
+      "label": "jute bags in a warehouse",
+      "setup": [
+        [
+          "BG1",
+          "Clean and repair the warehouse; seal cracks, rodent holes and roof leaks before stacking."
+        ],
+        [
+          "BG2",
+          "Stack bags on pallets or dunnage, at least 50 cm away from the walls."
+        ],
+        [
+          "BG3",
+          "Use clean, dry, undamaged bags and keep stacks no more than 12 to 15 bags high."
+        ]
+      ],
+      "routine": [
+        [
+          "BG4",
+          "Look for rodent droppings, damaged bags and spilled produce; keep the floor swept."
+        ],
+        [
+          "BG5",
+          "Ventilate on dry days and keep doors closed in humid or rainy weather."
+        ]
+      ]
+    },
+    "hermetic_bags": {
+      "label": "hermetic bags",
+      "setup": [
+        [
+          "HB1",
+          "Check each liner for holes by filling it with air before use."
+        ],
+        [
+          "HB2",
+          "Fill the bag, press out as much air as possible, then twist and tie each layer separately."
+        ],
+        [
+          "HB3",
+          "Keep bags on pallets in shade, away from sharp objects and rodents."
+        ]
+      ],
+      "routine": [
+        [
+          "HB4",
+          "Do not open the bags during storage; every opening lets oxygen back in."
+        ],
+        [
+          "HB5",
+          "Inspect the outside of the bags for punctures or rodent damage and re-bag if a liner is holed."
+        ]
+      ]
+    },
+    "metal_silo": {
+      "label": "a metal silo",
+      "setup": [
+        [
+          "MS1",
+          "Clean the silo, check for rust or holes and place it on a raised platform under shade."
+        ],
+        [
+          "MS2",
+          "Fill the silo completely with cool, dry produce and close the inlet and outlet tightly."
+        ],
+        [
+          "MS3",
+          "Seal the inlet and outlet lids with rubber bands or tape so the silo is airtight."
+        ]
+      ],
+      "routine": [
+        [
+          "MS4",
+          "Keep the lids sealed between withdrawals and re-seal straight after taking produce out."
+        ],
+        [
+          "MS5",
+          "Feel the silo wall for warm spots and check for condensation under the lid."
+        ]
+      ]
+    },
+    "cold_storage": {
+      "label": "cold storage",
+      "setup": [
+        [
+          "CS1",
+          "Confirm the room is at the set temperature and humidity before loading and that the thermometer works."
+        ],
+        [
+          "CS2",
+          "Stack crates or bags with air gaps between stacks and away from the walls and the cooling unit."
+        ],
+        [
+          "CS3",
+          "Label each lot with the crop, date in and planned date out."
+        ]
+      ],
+      "routine": [
+        [
+          "CS4",
+          "Record room temperature and humidity every day; report any rise at once."
+        ],
+        [
+          "CS5",
+          "Keep the door closed, check for water dripping on the produce and for power cuts."
+        ]
+      ]
+    },
+    "ventilated_shed": {
+      "label": "a ventilated shed",
+      "setup": [
+        [
+          "VS1",
+          "Use a raised, roofed structure with open or slatted sides so air can pass through."
+        ],
+        [
+          "VS2",
+          "Keep the produce in layers or stacks no deeper than 1 to 1.5 m so air reaches the middle."
+        ],
+        [
+          "VS3",
+          "Protect the produce from rain, direct sun and ground moisture."
+        ]
+      ],
+      "routine": [
+        [
+          "VS4",
+          "Turn or re-stack the produce if the middle of the heap feels warm or damp."
+        ],
+        [
+          "VS5",
+          "Close the side curtains during rain or fog and open them again in dry weather."
+        ]
+      ]
+    }
+  },
+  "rules": {
+    "wheat": {
+      "warehouse_bags": {
+        "max_days": 180,
+        "conditions": "cool, dry and shaded; keep moisture at or below the safe limit",
+        "inspect_every_days": 14
+      },
+      "hermetic_bags": {
+        "max_days": 365,
+        "conditions": "cool, dry and shaded; keep moisture at or below the safe limit; bags stay sealed",
+        "inspect_every_days": 30
+      },
+      "metal_silo": {
+        "max_days": 365,
+        "conditions": "cool, dry and shaded; keep moisture at or below the safe limit; silo stays sealed",
+        "inspect_every_days": 30
+      }
+    },
+    "rice": {
+      "warehouse_bags": {
+        "max_days": 120,
+        "conditions": "cool, dry and shaded; keep moisture at or below the safe limit",
+        "inspect_every_days": 14
+      },
+      "hermetic_bags": {
+        "max_days": 270,
+        "conditions": "cool, dry and shaded; keep moisture at or below the safe limit; bags stay sealed",
+        "inspect_every_days": 30
+      },
+      "metal_silo": {
+        "max_days": 270,
+        "conditions": "cool, dry and shaded; keep moisture at or below the safe limit; silo stays sealed",
+        "inspect_every_days": 30
+      }
+    },
+    "maize": {
+      "warehouse_bags": {
+        "max_days": 90,
+        "conditions": "cool, dry and shaded; keep moisture at or below the safe limit",
+        "inspect_every_days": 14
+      },
+      "hermetic_bags": {
+        "max_days": 240,
+        "conditions": "cool, dry and shaded; keep moisture at or below the safe limit; bags stay sealed",
+        "inspect_every_days": 30
+      },
+      "metal_silo": {
+        "max_days": 180,
+        "conditions": "cool, dry and shaded; keep moisture at or below the safe limit; silo stays sealed",
+        "inspect_every_days": 30
+      }
+    },
+    "chickpea": {
+      "warehouse_bags": {
+        "max_days": 120,
+        "conditions": "cool, dry and shaded; keep moisture at or below the safe limit",
+        "inspect_every_days": 14
+      },
+      "hermetic_bags": {
+        "max_days": 300,
+        "conditions": "cool, dry and shaded; keep moisture at or below the safe limit; bags stay sealed",
+        "inspect_every_days": 30
+      },
+      "metal_silo": {
+        "max_days": 240,
+        "conditions": "cool, dry and shaded; keep moisture at or below the safe limit; silo stays sealed",
+        "inspect_every_days": 30
+      }
+    },
+    "potato": {
+      "cold_storage": {
+        "max_days": 240,
+        "conditions": "2 to 4 C at 90 to 95% relative humidity, in the dark",
+        "inspect_every_days": 15
+      },
+      "ventilated_shed": {
+        "max_days": 90,
+        "conditions": "cool, dark and well ventilated",
+        "inspect_every_days": 7
+      },
+      "warehouse_bags": {
+        "max_days": 21,
+        "conditions": "cool, dark room; mesh or jute bags only",
+        "inspect_every_days": 3
+      }
+    },
+    "onion": {
+      "ventilated_shed": {
+        "max_days": 150,
+        "conditions": "dry, airy and shaded; 25 to 30 C at 65 to 70% relative humidity",
+        "inspect_every_days": 10
+      },
+      "cold_storage": {
+        "max_days": 240,
+        "conditions": "0 to 2 C at 65 to 70% relative humidity",
+        "inspect_every_days": 15
+      },
+      "warehouse_bags": {
+        "max_days": 30,
+        "conditions": "dry, airy room; mesh bags only",
+        "inspect_every_days": 5
+      }
+    },
+    "tomato": {
+      "cold_storage": {
+        "max_days": 21,
+        "conditions": "12 to 15 C at 85 to 90% relative humidity; never below 10 C",
+        "inspect_every_days": 2
+      },
+      "ventilated_shed": {
+        "max_days": 5,
+        "conditions": "shaded, airy and as cool as possible",
+        "inspect_every_days": 1
+      }
+    },
+    "apple": {
+      "cold_storage": {
+        "max_days": 180,
+        "conditions": "0 to 2 C at 90 to 95% relative humidity",
+        "inspect_every_days": 15
+      },
+      "ventilated_shed": {
+        "max_days": 14,
+        "conditions": "shaded, airy and cool",
+        "inspect_every_days": 3
+      }
+    }
+  },
+  "unsuitable": {
+    "grain_pulse": {
+      "cold_storage": "dry grain and pulses keep well at ambient temperature, so the sample guide does not cover cold storage for them",
+      "ventilated_shed": "an open-sided shed exposes dry grain to humid air, insects and rodents"
+    },
+    "perishable": {
+      "hermetic_bags": "fresh produce needs air; sealed in an airtight bag it sweats and rots",
+      "metal_silo": "fresh produce needs air and cannot be piled deep; a sealed silo makes it rot",
+      "warehouse_bags": "soft fruit is crushed and overheats in bags"
+    }
+  },
+  "long_term": [
+    [
+      "LT1",
+      "Keep a storage record: date in, quantity, each inspection and anything removed."
+    ],
+    [
+      "LT2",
+      "If insects or mould are spreading, separate the affected lot and get advice from a licensed pest-control operator or the extension officer; do not apply chemicals yourself."
+    ]
+  ],
+  "moisture_step": [
+    "MC1",
+    "The moisture reading you gave is above the safe limit. Dry the produce to the safe moisture content before storing."
+  ]
+}
